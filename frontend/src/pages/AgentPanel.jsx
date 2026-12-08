@@ -1,0 +1,1 @@
+export default function AgentPanel(){return <main><h1>Agent Panel</h1><section className="parcel-card"><h2>Status updates</h2><p>Agent tools placeholder. Use PATCH /api/v1/parcels/:id/status to advance a parcel by one status.</p></section></main>;}
